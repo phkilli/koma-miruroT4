@@ -1,0 +1,23 @@
+{
+  "name": "koma-miruroT4",
+  "description": "KomaJS JavaScriptCore source repository for Miruro.",
+  "specVersion": 1,
+  "sources": [
+    {
+      "id": "miruro",
+      "name": "Miruro",
+      "mediaType": "anime",
+      "version": "1.0.0",
+      "lang": "en",
+      "isNsfw": false,
+      "audioModes": [
+        "sub",
+        "dub"
+      ],
+      "scriptPath": "anime/miruro.js",
+      "baseUrl": "https://miruro.cx",
+      "iconUrl": "https://miruro.cx/icon-dark-1024x1024.png",
+      "updatedAt": "2026-12-26T18:10:02Z"
+    }
+  ]
+}
